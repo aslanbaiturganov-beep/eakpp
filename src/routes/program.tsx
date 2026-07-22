@@ -1,12 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { BookOpen, MessagesSquare, Users, Award, Wallet, Phone } from "lucide-react";
+import { BookOpen, MessagesSquare, Users, Award, Wallet, Phone, MessageCircle } from "lucide-react";
 import {
   Accordion,
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { LeadForm } from "@/components/LeadForm";
 import { formatCards, modules } from "@/lib/site-data";
 
 export const Route = createFileRoute("/program")({

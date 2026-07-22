@@ -1,6 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Phone, MapPin, Clock } from "lucide-react";
-import { LeadForm } from "@/components/LeadForm";
 
 export const Route = createFileRoute("/contacts")({
   head: () => ({

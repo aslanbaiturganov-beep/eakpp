@@ -1,8 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, BookOpen, Users, MessagesSquare, Calendar, MapPin, Wallet, GraduationCap } from "lucide-react";
+import { ArrowRight, BookOpen, Users, MessagesSquare, Calendar, MapPin, Wallet, GraduationCap, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { TeacherCard } from "@/components/TeacherCard";
-import { LeadForm } from "@/components/LeadForm";
 import { teachers, formatCards } from "@/lib/site-data";
 
 export const Route = createFileRoute("/")({

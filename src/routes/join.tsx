@@ -1,6 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { UserPlus, BookMarked, ShieldCheck, Users2 } from "lucide-react";
-import { LeadForm } from "@/components/LeadForm";
+import { UserPlus, BookMarked, ShieldCheck, Users2, MessageCircle } from "lucide-react";
 
 export const Route = createFileRoute("/join")({
   head: () => ({
