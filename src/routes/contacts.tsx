@@ -50,18 +50,20 @@ function Contacts() {
             />
           </div>
 
-          <div>
-            <h2 className="text-2xl font-semibold sm:text-3xl">Форма обратной связи</h2>
+          <div className="rounded-2xl border border-border bg-card p-6 md:p-8">
+            <h2 className="text-2xl font-semibold sm:text-3xl">Связаться через WhatsApp</h2>
             <p className="mt-3 text-muted-foreground">
-              Опишите ваш вопрос — мы свяжемся с вами в ближайшее время.
+              Напишите Юлии — она ответит на вопросы о записи на курс и вступлении в ассоциацию.
             </p>
-            <div className="mt-6">
-              <LeadForm
-                extraLabel="Тема обращения"
-                extraPlaceholder="Запись на курс / вступление в ассоциацию / другое"
-                submitLabel="Отправить сообщение"
-              />
-            </div>
+            <a
+              href="https://wa.me/77017108694?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%AE%D0%BB%D0%B8%D1%8F%21%20%D0%AF%20%D1%85%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%20%D0%95%D0%90%D0%9A%D0%9F%D0%9F."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#25D366] px-6 py-3 text-sm font-semibold text-white transition-transform hover:scale-105"
+            >
+              <MessageCircle size={18} />
+              Написать в WhatsApp
+            </a>
           </div>
         </div>
       </section>
