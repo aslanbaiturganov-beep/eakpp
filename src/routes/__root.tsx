@@ -127,7 +127,7 @@ function RootShell({ children }: { children: ReactNode }) {
 }
 
 function RootComponent() {
-  const { queryClient } = Route.useRouteContext();
+  const { query plannerClient } = Route.useRouteContext();
 
   return (
     <QueryClientProvider client={queryClient}>
@@ -138,6 +138,7 @@ function RootComponent() {
         </main>
         <Footer />
       </div>
+      <WhatsAppButton />
     </QueryClientProvider>
   );
 }
