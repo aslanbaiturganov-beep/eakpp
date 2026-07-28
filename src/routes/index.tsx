@@ -11,6 +11,7 @@ import {
   MessageCircle,
   CheckCircle2,
   Phone,
+  Award,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { TeacherCard } from "@/components/TeacherCard";
