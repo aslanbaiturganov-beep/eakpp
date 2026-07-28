@@ -265,7 +265,7 @@ function Home() {
           <div className="mt-10 rounded-3xl border border-border bg-card p-8 md:p-10">
             <div className="text-3xl font-semibold text-foreground">125 000 ₸</div>
             <p className="mt-1 text-muted-foreground">Стоимость одного модуля</p>
-            <p look-ignore="true" className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {[
                 "двухдневный семинар",
                 "мастерская КПТ",
