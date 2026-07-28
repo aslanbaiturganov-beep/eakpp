@@ -1,11 +1,25 @@
+import { useRouterState } from "@tanstack/react-router";
+
 const PHONE = "77017108694";
-const MESSAGE = encodeURIComponent("Здравствуйте, Юлия! Я хочу узнать про ЕАКПП.");
-const WHATSAPP_URL = `https://wa.me/${PHONE}?text=${MESSAGE}`;
+
+const MESSAGES: Record<string, string> = {
+  "/program": "Здравствуйте, Юлия! Я хочу узнать подробнее о программе обучения «Основы КПТ» в ЕАКПП.",
+  "/join": "Здравствуйте, Юлия! Я хочу узнать об условиях вступления в ЕАКПП.",
+};
+
+const DEFAULT_MESSAGE = "Здравствуйте, Юлия! Я хочу узнать про ЕАКПП.";
+
+function getWhatsAppUrl(pathname: string) {
+  const message = MESSAGES[pathname] ?? DEFAULT_MESSAGE;
+  return `https://wa.me/${PHONE}?text=${encodeURIComponent(message)}`;
+}
 
 export function WhatsAppButton() {
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
+
   return (
     <a
-      href={WHATSAPP_URL}
+      href={getWhatsAppUrl(pathname)}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Написать в WhatsApp"
