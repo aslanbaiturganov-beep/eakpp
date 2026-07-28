@@ -6,7 +6,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { formatCards, modules } from "@/lib/site-data";
+import { formatCards, modules, whatsAppPhone, whatsAppMessages } from "@/lib/site-data";
 
 export const Route = createFileRoute("/program")({
   head: () => ({
@@ -90,15 +90,19 @@ function Program() {
                     </div>
                     <div className="min-w-0 flex-1">
                       <div className="text-base font-semibold sm:text-lg">Модуль {m.n}. {m.title}</div>
-                      <div className="mt-0.5 truncate text-sm text-muted-foreground">{m.dates}</div>
+                      <div className="mt-0.5 truncate text-sm text-muted-foreground">Семинар: {m.seminarDates} · Практика: {m.practiceDate}</div>
                     </div>
                   </div>
                 </AccordionTrigger>
                 <AccordionContent className="pb-6 pt-1">
                   <div className="grid gap-4 pl-14 text-sm md:grid-cols-2">
                     <div>
-                      <div className="text-xs font-medium uppercase tracking-wider text-brand-deep">Даты</div>
-                      <div className="mt-1 text-foreground/90">{m.dates}</div>
+                      <div className="text-xs font-medium uppercase tracking-wider text-brand-deep">Семинар</div>
+                      <div className="mt-1 text-foreground/90">{m.seminarDates}</div>
+                    </div>
+                    <div>
+                      <div className="text-xs font-medium uppercase tracking-wider text-brand-deep">Практика</div>
+                      <div className="mt-1 text-foreground/90">{m.practiceDate}</div>
                     </div>
                     {m.location && (
                       <div>
@@ -108,7 +112,14 @@ function Program() {
                     )}
                     <div className="md:col-span-2">
                       <div className="text-xs font-medium uppercase tracking-wider text-brand-deep">Темы</div>
-                      <p className="mt-1 text-muted-foreground">{m.topics}</p>
+                      <ul className="mt-2 space-y-1 text-muted-foreground">
+                        {m.topics.map((topic) => (
+                          <li key={topic} className="flex gap-2">
+                            <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-brand-deep" />
+                            {topic}
+                          </li>
+                        ))}
+                      </ul>
                     </div>
                     <div className="md:col-span-2">
                       <div className="text-xs font-medium uppercase tracking-wider text-brand-deep">Ведущие</div>
@@ -164,7 +175,7 @@ function Program() {
               Напишите Юлии в WhatsApp — она расскажет детали и поможет с записью.
             </p>
             <a
-              href="https://wa.me/77017108694?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%AE%D0%BB%D0%B8%D1%8F%21%20%D0%AF%20%D1%85%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%83%20%D0%95%D0%90%D0%9A%D0%9F%D0%9F."
+              href={`https://wa.me/${whatsAppPhone}?text=${encodeURIComponent(whatsAppMessages.program)}`}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#25D366] px-6 py-3 text-sm font-semibold text-white transition-transform hover:scale-105"
