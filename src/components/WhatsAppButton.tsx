@@ -1,17 +1,16 @@
 import { useRouterState } from "@tanstack/react-router";
-
-const PHONE = "77017108694";
+import { whatsAppPhone, whatsAppMessages } from "@/lib/site-data";
 
 const MESSAGES: Record<string, string> = {
-  "/program": "Здравствуйте, Юлия! Я хочу узнать подробнее о программе обучения «Основы КПТ» в ЕАКПП.",
-  "/join": "Здравствуйте, Юлия! Я хочу узнать об условиях вступления в ЕАКПП.",
+  "/program": whatsAppMessages.program,
+  "/join": whatsAppMessages.join,
 };
 
-const DEFAULT_MESSAGE = "Здравствуйте, Юлия! Я хочу узнать про ЕАКПП.";
+const DEFAULT_MESSAGE = whatsAppMessages.default;
 
 function getWhatsAppUrl(pathname: string) {
   const message = MESSAGES[pathname] ?? DEFAULT_MESSAGE;
-  return `https://wa.me/${PHONE}?text=${encodeURIComponent(message)}`;
+  return `https://wa.me/${whatsAppPhone}?text=${encodeURIComponent(message)}`;
 }
 
 export function WhatsAppButton() {
