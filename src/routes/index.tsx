@@ -293,7 +293,7 @@ function Home() {
           <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {audience.map((item) => (
               <li key={item} className="flex items-center gap-3 rounded-xl border border-border bg-card p-4 text-sm text-muted-foreground">
-                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-semibold text-brand-deep" style={{ background: "var(--gradient-brand)"..." }}>
+                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-semibold text-brand-deep" style={{ background: "var(--gradient-brand)" }}>
                   <CheckCircle2 size={12} />
                 </span>
                 {item}
