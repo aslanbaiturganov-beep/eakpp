@@ -37,6 +37,8 @@
   --color-brand: var(--brand);
   --color-brand-deep: var(--brand-deep);
   --color-surface: var(--surface);
+  --color-warm: var(--warm);
+  --color-warm-soft: var(--warm-soft);
 }
 
 :root {
