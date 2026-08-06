@@ -49,6 +49,9 @@
   --brand: oklch(0.78 0.09 245);       /* #7DB5E6 */
   --brand-deep: oklch(0.55 0.09 250);  /* #4C769E */
   --surface: oklch(0.985 0.008 240);   /* #F5FAFF */
+  --warm: oklch(0.74 0.10 55);         /* тёплый терракотово-песочный акцент */
+  --warm-soft: oklch(0.95 0.035 70);
+
 
   --background: oklch(1 0 0);
   --foreground: oklch(0.20 0.01 260);  /* #1A1A1A graphite */
