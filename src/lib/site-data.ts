@@ -1,5 +1,6 @@
 import guseynova from "@/assets/Гусейнова_Нина.jpeg.asset.json";
 import zhumadilova from "@/assets/Думадилова_Валентина.jpeg.asset.json";
+import melnik from "@/assets/Мельник_Алексей.jpeg.asset.json";
 import ponomarev from "@/assets/Пономарёв_Роман.jpeg.asset.json";
 import sklyar from "@/assets/Скляр_Сергей.jpeg.asset.json";
 import stankina from "@/assets/Станкевич_Елена.jpeg.asset.json";
@@ -17,6 +18,7 @@ export const teachers: Teacher[] = [
     title:
       "Клинический психолог, КПТ, РЭПТ, нейрокоуч, супервизор, ведущий групп. Вице - президент ЕАКПП",
     initials: "МА",
+    photo: melnik.url,
   },
   {
     name: "Гусейнова Нина Науфальевна",
