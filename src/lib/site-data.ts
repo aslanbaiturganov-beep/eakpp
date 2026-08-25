@@ -1,7 +1,7 @@
 import guseynova from "@/assets/Гусейнова_Нина.jpeg.asset.json";
 import zhumadilova from "@/assets/Думадилова_Валентина.jpeg.asset.json";
 import melnik from "@/assets/Мельник_Алексей.jpeg.asset.json";
-import ponomarev from "@/assets/Пономарёв_Роман-2.jpeg.asset.json";
+import ponomarev from "@/assets/Пономарёв_Роман-3.jpeg.asset.json";
 import sklyar from "@/assets/Скляр_Сергей.jpeg.asset.json";
 import stankina from "@/assets/Станкина_Елена.jpeg.asset.json";
 
