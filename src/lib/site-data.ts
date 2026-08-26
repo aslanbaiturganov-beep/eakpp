@@ -3,7 +3,7 @@ import zhumadilova from "@/assets/Думадилова_Валентина.jpeg.a
 import melnik from "@/assets/Мельник_Алексей.jpeg.asset.json";
 import ponomarev from "@/assets/Пономарёв_Роман-3.jpeg.asset.json";
 import sklyar from "@/assets/Скляр_Сергей.jpeg.asset.json";
-import stankina from "@/assets/Станкина_Елена.jpeg.asset.json";
+import stankina from "@/assets/Станкина_Елена-2.jpeg.asset.json";
 
 export type Teacher = {
   name: string;
