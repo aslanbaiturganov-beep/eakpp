@@ -29,7 +29,7 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: "ЕАКПП — Обучение когнитивно-поведенческой психотерапии" },
       {
         property: "og:description",
-        content: "Базовый курс по КПТ. Старт 3 октября 2026, 6 модулей, 216 часов, Алматы.",
+        content: "Базовый курс по КПТ. Старт 13 марта 2027, 6 модулей, 216 часов, Алматы.",
       },
     ],
   }),
@@ -68,7 +68,7 @@ function Home() {
             <ul className="mt-6 space-y-2 text-sm text-muted-foreground">
               <li className="flex items-center gap-2">
                 <Calendar size={16} className="text-brand-deep" />
-                <span>Старт обучения: <strong className="text-foreground">3 октября 2026 года</strong></span>
+                <span>Старт обучения: <strong className="text-foreground">13 марта 2027 года</strong></span>
               </li>
               <li className="flex items-center gap-2">
                 <MapPin size={16} className="text-brand-deep" />
@@ -101,7 +101,7 @@ function Home() {
               <div className="text-xs font-medium uppercase tracking-widest text-brand-deep">Ближайший поток</div>
               <div className="mt-3 text-2xl font-semibold text-foreground">«Основы КПТ: от теории к практике»</div>
               <ul className="mt-6 space-y-3 text-sm text-muted-foreground">
-                <li className="flex gap-3"><Calendar size={18} className="text-brand-deep shrink-0" /> Старт: 3–4 октября 2026 г.</li>
+                <li className="flex gap-3"><Calendar size={18} className="text-brand-deep shrink-0" /> Старт: 13–14 марта 2027 г.</li>
                 <li className="flex gap-3"><BookOpen size={18} className="text-brand-deep shrink-0" /> 6 модулей: семинар + мастерская + интервизия</li>
                 <li className="flex gap-3"><Wallet size={18} className="text-brand-deep shrink-0" /> 125 000 ₸ за один модуль</li>
                 <li className="flex gap-3"><MapPin size={18} className="text-brand-deep shrink-0" /> БЦ «Нурлытау», Алматы</li>

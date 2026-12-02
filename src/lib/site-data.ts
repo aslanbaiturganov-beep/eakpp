@@ -70,8 +70,8 @@ export const modules: Module[] = [
   {
     n: 1,
     title: "Основы когнитивно-поведенческой психотерапии",
-    seminarDates: "3–4 октября 2026",
-    practiceDate: "17 октября 2026",
+    seminarDates: "13–14 марта 2027",
+    practiceDate: "уточняется",
     location: "БЦ «Нурлытау», корпус 4В, офис 2101, Алматы",
     topics: [
       "основы КПТ",
@@ -87,8 +87,8 @@ export const modules: Module[] = [
   {
     n: 2,
     title: "Когнитивная концептуализация",
-    seminarDates: "14–15 ноября 2026",
-    practiceDate: "21 ноября 2026",
+    seminarDates: "17–18 апреля 2027",
+    practiceDate: "уточняется",
     location: "БЦ «Нурлытау», корпус 4В, офис 2101, Алматы",
     topics: [
       "когнитивная концептуализация",
@@ -102,8 +102,8 @@ export const modules: Module[] = [
   {
     n: 3,
     title: "Поведенческая терапия",
-    seminarDates: "12–13 декабря 2026",
-    practiceDate: "19 декабря 2026",
+    seminarDates: "15–16 мая 2027",
+    practiceDate: "уточняется",
     location: "БЦ «Нурлытау», корпус 4В, офис 2101, Алматы",
     topics: [
       "основы поведенческой психологии",
@@ -116,8 +116,8 @@ export const modules: Module[] = [
   {
     n: 4,
     title: "Рационально-эмотивно-поведенческая терапия (РЭПТ)",
-    seminarDates: "9–10 января 2027",
-    practiceDate: "16 января 2027",
+    seminarDates: "12–13 июня 2027",
+    practiceDate: "уточняется",
     location: "БЦ «Нурлытау», корпус 4В, офис 2101, Алматы",
     topics: [
       "теория РЭПТ",
@@ -131,8 +131,8 @@ export const modules: Module[] = [
   {
     n: 5,
     title: "КПТ депрессивных расстройств",
-    seminarDates: "20–21 февраля 2027",
-    practiceDate: "27 февраля 2027",
+    seminarDates: "4–5 сентября 2027",
+    practiceDate: "уточняется",
     location: "БЦ «Нурлытау», корпус 4В, офис 2101, Алматы",
     topics: [
       "диагностика депрессии",
@@ -146,8 +146,8 @@ export const modules: Module[] = [
   {
     n: 6,
     title: "Подготовка к супервизионному семинару",
-    seminarDates: "20 марта 2027",
-    practiceDate: "10–11 апреля 2027",
+    seminarDates: "6–7 ноября 2027",
+    practiceDate: "уточняется",
     location: "БЦ «Нурлытау», корпус 4В, офис 2101, Алматы",
     topics: [
       "практическая мастерская и интервизия",
