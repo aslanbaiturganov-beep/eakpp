@@ -1,9 +1,5 @@
 import guseynova from "@/assets/Гусейнова_Нина.jpeg.asset.json";
-import zhumadilova from "@/assets/Думадилова_Валентина.jpeg.asset.json";
 import melnik from "@/assets/Мельник_Алексей.jpeg.asset.json";
-import ponomarev from "@/assets/Пономарёв_Роман-3.jpeg.asset.json";
-import sklyar from "@/assets/Скляр_Сергей.jpeg.asset.json";
-import stankina from "@/assets/Станкина_Елена-2.jpeg.asset.json";
 
 export type Teacher = {
   name: string;
@@ -26,32 +22,6 @@ export const teachers: Teacher[] = [
       "Клинический психолог, КПТ-психолог, EMDR-терапевт, брейн-тренер, психотерапевт по методу символдрамы. Председатель ЕАКПП Алматы и Алматинской области.",
     initials: "ГН",
     photo: guseynova.url,
-  },
-  {
-    name: "Скляр Сергей Владимирович",
-    title:
-      "к.м.н., врач-психотерапевт высшей категории, директор Центра психотерапии Сергея Скляра, старший преподаватель кафедры Общей и этнической психологии Казахского национального университета им.Аль-Фараби",
-    initials: "СС",
-    photo: sklyar.url,
-  },
-  {
-    name: "Станкина Елена Владимировна",
-    title: "Клинический психолог, гештальт-терапевт, КПТ-терапевт.",
-    initials: "СЕ",
-    photo: stankina.url,
-  },
-  {
-    name: "Пономарев Роман Дмитриевич",
-    title: "Клинический психолог, КПТ-терапевт.",
-    initials: "ПР",
-    photo: ponomarev.url,
-  },
-  {
-    name: "Жумадилова Валентина Калбаевна",
-    title:
-      "психолог, соучредитель Центра психотерапии Сергея Скляра, КПТ-терапевт.",
-    initials: "ЖВ",
-    photo: zhumadilova.url,
   },
 ];
 

@@ -19,7 +19,7 @@ export const Route = createFileRoute("/about")({
 });
 
 const leadership = teachers.filter((t) =>
-  ["Мельник Алексей Леодорович", "Гусейнова Нина Науфальевна", "Скляр Сергей Владимирович", "Жумадилова Валентина Калбаевна"].includes(t.name),
+  ["Мельник Алексей Леодорович", "Гусейнова Нина Науфальевна"].includes(t.name),
 );
 
 function About() {
@@ -68,7 +68,7 @@ function About() {
             <div className="text-xs font-medium uppercase tracking-widest text-brand-deep">Команда</div>
             <h2 className="mt-3 text-3xl font-semibold sm:text-4xl">Руководство ассоциации</h2>
           </div>
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-2">
             {leadership.map((t) => <TeacherCard key={t.name} t={t} />)}
           </div>
           <p className="mt-8 text-sm text-muted-foreground">
